@@ -1,0 +1,539 @@
+[2026-11-14 20:30:25] [WARNING] [avito_sdk:115] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:30:25] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 439) on https://www.avito.ru/web/1/slocations
+[2026-11-14 20:30:25] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (439) on https://www.avito.ru/web/1/slocations. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:30:28] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://www.avito.ru/web/1/slocations
+[2026-11-14 20:30:28] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://www.avito.ru/web/1/slocations. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:30:32] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 439) on https://www.avito.ru/web/1/slocations
+[2026-11-14 20:30:32] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (439) on https://www.avito.ru/web/1/slocations. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:30:37] [WARNING] [avito_sdk:202] Не удалось разрешить регион через Avito: HTTP request failed after 3 attempts: https://www.avito.ru/web/1/slocations
+[2026-11-14 20:30:38] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5
+[2026-11-14 20:30:38] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:30:43] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/2745802009
+[2026-11-14 20:30:43] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/3434268004
+[2026-11-14 20:30:44] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/3444126393
+[2026-11-14 20:30:44] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/4043507327
+[2026-11-14 20:30:46] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8211417722
+[2026-11-14 20:30:47] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8116011212
+[2026-11-14 20:31:16] [WARNING] [avito_sdk:115] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:31:17] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 439) on https://www.avito.ru/web/1/slocations
+[2026-11-14 20:31:17] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (439) on https://www.avito.ru/web/1/slocations. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:31:19] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 439) on https://www.avito.ru/web/1/slocations
+[2026-11-14 20:31:19] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (439) on https://www.avito.ru/web/1/slocations. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:31:23] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 439) on https://www.avito.ru/web/1/slocations
+[2026-11-14 20:31:23] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (439) on https://www.avito.ru/web/1/slocations. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:31:28] [WARNING] [avito_sdk:202] Не удалось разрешить регион через Avito: HTTP request failed after 3 attempts: https://www.avito.ru/web/1/slocations
+[2026-11-14 20:31:28] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:31:28] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:31:31] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:31:31] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:31:35] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:31:35] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:31:41] [WARNING] [avito_sdk:361] Error fetching search page 1 attempt 1/3: HTTP request failed after 3 attempts: https://m.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:31:41] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:31:41] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:31:44] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:31:44] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:31:50] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8522395521
+[2026-11-14 20:31:50] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8392264488
+[2026-11-14 20:31:51] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8395985709
+[2026-11-14 20:31:52] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8589383908
+[2026-11-14 20:31:52] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8535563523
+[2026-11-14 20:31:53] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8432405979
+[2026-11-14 20:31:53] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8430296508
+[2026-11-14 20:31:54] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8404019575
+[2026-11-14 20:31:54] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8494907592
+[2026-11-14 20:31:55] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8469181103
+[2026-11-14 20:31:55] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8502302759
+[2026-11-14 20:31:56] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8535063746
+[2026-11-14 20:31:56] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8589084986
+[2026-11-14 20:31:57] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8430170887
+[2026-11-14 20:31:57] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8442071657
+[2026-11-14 20:31:58] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8446009106
+[2026-11-14 20:31:58] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8452166679
+[2026-11-14 20:31:58] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8411659033
+[2026-11-14 20:31:59] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8548892569
+[2026-11-14 20:31:59] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8589630762
+[2026-11-14 20:32:00] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8442316133
+[2026-11-14 20:32:00] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8535630771
+[2026-11-14 20:32:01] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8553546163
+[2026-11-14 20:32:01] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8503256644
+[2026-11-14 20:32:02] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8446386355
+[2026-11-14 20:32:02] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8433240654
+[2026-11-14 20:32:03] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8607253601
+[2026-11-14 20:32:03] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8505603292
+[2026-11-14 20:32:04] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8454679843
+[2026-11-14 20:32:04] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:32:04] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:32:07] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:32:07] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:32:11] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:32:11] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:32:17] [WARNING] [avito_sdk:361] Error fetching search page 2 attempt 1/3: HTTP request failed after 3 attempts: https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:32:17] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:32:17] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:32:20] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:32:20] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:32:24] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:32:24] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:32:30] [WARNING] [avito_sdk:361] Error fetching search page 2 attempt 2/3: HTTP request failed after 3 attempts: https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:32:30] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:32:30] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:32:33] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:32:33] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:32:37] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:32:37] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:32:42] [WARNING] [avito_sdk:361] Error fetching search page 2 attempt 3/3: HTTP request failed after 3 attempts: https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:34:27] [WARNING] [avito_sdk:115] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:34:28] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 439) on https://www.avito.ru/web/1/slocations
+[2026-11-14 20:34:28] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (439) on https://www.avito.ru/web/1/slocations. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:34:30] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://www.avito.ru/web/1/slocations
+[2026-11-14 20:34:30] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://www.avito.ru/web/1/slocations. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:34:34] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 439) on https://www.avito.ru/web/1/slocations
+[2026-11-14 20:34:34] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (439) on https://www.avito.ru/web/1/slocations. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:34:39] [WARNING] [avito_sdk:202] Не удалось разрешить регион через Avito: HTTP request failed after 3 attempts: https://www.avito.ru/web/1/slocations
+[2026-11-14 20:34:39] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:34:39] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:34:42] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:34:42] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:34:47] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:34:47] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:34:53] [WARNING] [avito_sdk:361] Error fetching search page 1 attempt 1/3: HTTP request failed after 3 attempts: https://m.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:34:53] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:34:53] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:34:55] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:34:55] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:35:01] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8430068437
+[2026-11-14 20:35:02] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8522395521
+[2026-11-14 20:35:02] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8392264488
+[2026-11-14 20:35:03] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8433452969
+[2026-11-14 20:35:03] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8589383908
+[2026-11-14 20:35:04] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8535563523
+[2026-11-14 20:35:05] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8432405979
+[2026-11-14 20:35:06] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8404019575
+[2026-11-14 20:35:06] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8494907592
+[2026-11-14 20:35:07] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8469181103
+[2026-11-14 20:35:07] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8535063746
+[2026-11-14 20:35:07] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8446009106
+[2026-11-14 20:35:08] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8452166679
+[2026-11-14 20:35:08] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8411659033
+[2026-11-14 20:35:10] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8589630762
+[2026-11-14 20:35:10] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8442316133
+[2026-11-14 20:35:10] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8535630771
+[2026-11-14 20:35:11] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8503256644
+[2026-11-14 20:35:11] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8454679843
+[2026-11-14 20:35:12] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8446386355
+[2026-11-14 20:35:12] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8433240654
+[2026-11-14 20:35:13] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8607253601
+[2026-11-14 20:35:13] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8505603292
+[2026-11-14 20:35:14] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8546271701
+[2026-11-14 20:35:14] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8404528267
+[2026-11-14 20:35:14] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8589305986
+[2026-11-14 20:35:15] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8431957039
+[2026-11-14 20:35:16] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:35:16] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:35:19] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:35:19] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:35:22] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:35:22] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:35:28] [WARNING] [avito_sdk:361] Error fetching search page 2 attempt 1/3: HTTP request failed after 3 attempts: https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:35:28] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:35:28] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:35:31] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:35:31] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:35:35] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:35:35] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:35:41] [WARNING] [avito_sdk:361] Error fetching search page 2 attempt 2/3: HTTP request failed after 3 attempts: https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:35:41] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:35:41] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:35:44] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2
+[2026-11-14 20:35:44] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=2. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:35:50] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8589305986
+[2026-11-14 20:35:51] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8431957039
+[2026-11-14 20:35:51] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8477092057
+[2026-11-14 20:35:52] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8392445550
+[2026-11-14 20:35:53] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8454454779
+[2026-11-14 20:35:53] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8501943554
+[2026-11-14 20:35:54] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8589200037
+[2026-11-14 20:35:54] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8472422217
+[2026-11-14 20:35:55] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8452636152
+[2026-11-14 20:35:55] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8606893599
+[2026-11-14 20:35:55] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8477752647
+[2026-11-14 20:35:56] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8472039283
+[2026-11-14 20:35:56] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8455157380
+[2026-11-14 20:35:57] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8553009588
+[2026-11-14 20:35:58] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8379958131
+[2026-11-14 20:35:59] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8501828385
+[2026-11-14 20:35:59] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8546328655
+[2026-11-14 20:36:00] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8546415473
+[2026-11-14 20:36:00] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8495643934
+[2026-11-14 20:36:01] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8452558089
+[2026-11-14 20:36:01] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8608892419
+[2026-11-14 20:36:02] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8523240326
+[2026-11-14 20:36:02] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8522303592
+[2026-11-14 20:36:02] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8404587644
+[2026-11-14 20:36:03] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8547500746
+[2026-11-14 20:36:03] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/api/1/card/items/8523169943
+[2026-11-14 20:36:04] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/api/1/card/items/8379165087
+[2026-11-14 20:36:04] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3
+[2026-11-14 20:36:04] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (403) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:36:07] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3
+[2026-11-14 20:36:07] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:36:11] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3
+[2026-11-14 20:36:11] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:36:16] [WARNING] [avito_sdk:361] Error fetching search page 3 attempt 1/3: HTTP request failed after 3 attempts: https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3
+[2026-11-14 20:36:16] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3
+[2026-11-14 20:36:16] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:36:19] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3
+[2026-11-14 20:36:19] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:36:23] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3
+[2026-11-14 20:36:23] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:36:28] [WARNING] [avito_sdk:361] Error fetching search page 3 attempt 2/3: HTTP request failed after 3 attempts: https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3
+[2026-11-14 20:36:29] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3
+[2026-11-14 20:36:29] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:36:31] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3
+[2026-11-14 20:36:31] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:36:35] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3
+[2026-11-14 20:36:35] [WARNING] [avito_sdk:319] [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.space/user.html?free&p=279117).
+[2026-11-14 20:36:40] [WARNING] [avito_sdk:361] Error fetching search page 3 attempt 3/3: HTTP request failed after 3 attempts: https://m.avito.ru/cheboksary?q=Playstation+5&s=104&p=3
+[2026-11-14 20:41:44] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:41:44] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:41:44] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:41:54] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10003)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:41:55] [WARNING] [avito_sdk:306] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:41:55] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:43:48] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:43:49] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:43:49] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-14 20:43:51] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:43:51] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:44:01] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10005)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:44:02] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:44:02] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-14 20:44:23] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10005)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:44:38] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10005)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:44:39] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:44:39] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-14 20:44:41] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:45:52] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10007)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:45:54] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:45:54] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-14 20:45:58] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:45:58] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:52:26] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:52:28] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:52:28] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-14 20:52:31] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:52:31] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:52:31] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:52:34] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104&p=3
+[2026-11-14 20:52:34] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-14 20:52:38] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104&p=3
+[2026-11-14 20:52:38] [WARNING] [avito_sdk:325] Error fetching search page 3 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104&p=3
+[2026-11-14 20:58:45] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:58:47] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:58:47] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-14 20:58:51] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:58:51] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 20:58:51] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 20:58:52] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-14 20:58:52] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-14 21:11:28] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 21:11:32] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 21:11:38] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 429) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 21:11:38] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 21:11:45] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 21:11:50] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 21:11:50] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-14 21:11:54] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 21:11:54] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 21:13:36] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 21:13:40] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 429) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-14 21:13:40] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-14 21:13:45] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-14 21:13:45] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-14 21:14:08] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-14 21:14:08] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-14 21:14:08] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-14 21:14:09] [INFO] [avito_sdk:111] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-14 21:14:09] [INFO] [avito_sdk:111] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-14 21:14:09] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-14 21:14:09] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-14 21:14:09] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-14 21:14:09] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-14 21:14:42] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 21:14:48] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 429) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-14 21:14:48] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-14 21:14:53] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 21:14:59] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-14 21:14:59] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-14 21:15:03] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-14 21:15:03] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-14 21:20:03] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-14 21:20:04] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 01:35:43] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 01:35:43] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 01:35:43] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 01:35:43] [INFO] [avito_sdk:111] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-15 01:35:43] [INFO] [avito_sdk:111] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-15 01:35:43] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 01:35:43] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 01:35:43] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 01:35:44] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 01:40:10] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 01:40:13] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 01:40:13] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 01:40:16] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 01:40:16] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 01:40:16] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 01:45:20] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 01:45:23] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 01:45:23] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 01:45:27] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 01:45:27] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 01:45:27] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 01:45:30] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 01:45:30] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 01:45:33] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 01:45:33] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:02:54] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:02:59] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:02:59] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:03:03] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:03:03] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:03:03] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:08:10] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:08:11] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:08:12] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:08:12] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:08:14] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:08:14] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:11:02] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:11:03] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:11:03] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:11:06] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:11:06] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:11:06] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:16:07] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:16:08] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:16:08] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:16:10] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:16:10] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:16:10] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:10000)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:21:34] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:21:35] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:21:35] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:21:39] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:21:39] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:21:39] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:21:42] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:21:42] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:26:42] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:26:43] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:26:43] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:26:43] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:26:46] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:26:46] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:46:10] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 02:46:10] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 02:46:10] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 02:46:10] [INFO] [avito_sdk:111] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-15 02:46:10] [INFO] [avito_sdk:111] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-15 02:46:11] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 02:46:11] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 02:46:11] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 02:46:11] [WARNING] [avito_sdk:121] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 02:46:48] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:46:49] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:46:50] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:46:50] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:46:53] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:46:53] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:49:26] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:49:26] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:49:26] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:49:30] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:49:30] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:49:30] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:49:33] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:49:33] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:53:56] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:53:58] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:53:58] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:54:01] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:54:01] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:54:01] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:54:01] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:54:01] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:56:02] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:56:03] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Iphone+13
+[2026-11-15 02:56:03] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:56:06] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Iphone+13&p=3
+[2026-11-15 02:56:06] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:56:09] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Iphone+13&p=3
+[2026-11-15 02:56:09] [WARNING] [avito_sdk:325] Error fetching search page 3 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Iphone+13&p=3
+[2026-11-15 02:59:36] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:59:36] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:59:36] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:59:39] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:59:39] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 02:59:39] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 02:59:41] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:59:41] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 02:59:44] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 02:59:44] [WARNING] [avito_sdk:325] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 03:00:26] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:00:37] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:02:52] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:02:53] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Iphone+13
+[2026-11-15 03:02:53] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:06:24] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:06:25] [WARNING] [avito_sdk:116] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:06:49] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:06:49] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:06:49] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:06:49] [INFO] [avito_sdk:113] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-15 03:06:49] [INFO] [avito_sdk:113] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-15 03:06:49] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:06:49] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:06:49] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:06:50] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:07:26] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:07:27] [INFO] [avito_sdk:732] Following Avito client-side redirect to https://www.avito.ru/cheboksary/telefony/mobilnye_telefony/apple/iphone_13-ASgBAgICA0SywA3svcgBtMANzqs5sMENiPw3?context=H4sIAAAAAAAA_0yQTXObMBiE_4uvPfQF46Ym00MtF40YQYocC8QNSTEfETgNXyad_veOnHjao2ZX7z67he_4v3vfAX-lzq-vT2qoz93qvvc9z_NXpBsUaYNGYzNJM9cPZq5Vy2eJgybnc02Duc6zyr5HkbEX6W4UaV4UGdABxJT0Gn8Huk8mjSmJ8Q-gTTJucQSCsjLGlKI9KzX6BPSOlQNagGasHPAOBE36Ae9B3LFaIw_osQR6SvoYfQaxT6arJyrnX0OocDXJ9lhGjz_RuGwUqS-KdLtepLGRKR918M4tWt7LtX7XW2aUazppcqO6-B93u5lU61QSOZXEfLF_bUeJzVisY-uRT851g4tO-ZvVH-xGXeDkWbjJEPmSofA_pvgj7zIJN4Ai3Y6HI1OkObtxQ5bocbe19zXm3o0TwusWX4FmyWS7C8qaG0fKocDb54-ctzwNFuFWJ9Xy5yILjVgzRTpHnw7k2-r-z98BAOubhEXdAQAA&localPriority=0&s=104
+[2026-11-15 03:07:27] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/telefony/mobilnye_telefony/apple/iphone_13-ASgBAgICA0SywA3svcgBtMANzqs5sMENiPw3?context=H4sIAAAAAAAA_0yQTXObMBiE_4uvPfQF46Ym00MtF40YQYocC8QNSTEfETgNXyad_veOnHjao2ZX7z67he_4v3vfAX-lzq-vT2qoz93qvvc9z_NXpBsUaYNGYzNJM9cPZq5Vy2eJgybnc02Duc6zyr5HkbEX6W4UaV4UGdABxJT0Gn8Huk8mjSmJ8Q-gTTJucQSCsjLGlKI9KzX6BPSOlQNagGasHPAOBE36Ae9B3LFaIw_osQR6SvoYfQaxT6arJyrnX0OocDXJ9lhGjz_RuGwUqS-KdLtepLGRKR918M4tWt7LtX7XW2aUazppcqO6-B93u5lU61QSOZXEfLF_bUeJzVisY-uRT851g4tO-ZvVH-xGXeDkWbjJEPmSofA_pvgj7zIJN4Ai3Y6HI1OkObtxQ5bocbe19zXm3o0TwusWX4FmyWS7C8qaG0fKocDb54-ctzwNFuFWJ9Xy5yILjVgzRTpHnw7k2-r-z98BAOubhEXdAQAA&localPriority=0&s=104
+[2026-11-15 03:07:27] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:07:30] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/telefony/mobilnye_telefony/apple/iphone_13-ASgBAgICA0SywA3svcgBtMANzqs5sMENiPw3?context=H4sIAAAAAAAA_0yQTXObMBiE_4uvPfQF46Ym00MtF40YQYocC8QNSTEfETgNXyad_veOnHjao2ZX7z67he_4v3vfAX-lzq-vT2qoz93qvvc9z_NXpBsUaYNGYzNJM9cPZq5Vy2eJgybnc02Duc6zyr5HkbEX6W4UaV4UGdABxJT0Gn8Huk8mjSmJ8Q-gTTJucQSCsjLGlKI9KzX6BPSOlQNagGasHPAOBE36Ae9B3LFaIw_osQR6SvoYfQaxT6arJyrnX0OocDXJ9lhGjz_RuGwUqS-KdLtepLGRKR918M4tWt7LtX7XW2aUazppcqO6-B93u5lU61QSOZXEfLF_bUeJzVisY-uRT851g4tO-ZvVH-xGXeDkWbjJEPmSofA_pvgj7zIJN4Ai3Y6HI1OkObtxQ5bocbe19zXm3o0TwusWX4FmyWS7C8qaG0fKocDb54-ctzwNFuFWJ9Xy5yILjVgzRTpHnw7k2-r-z98BAOubhEXdAQAA&localPriority=0&s=104
+[2026-11-15 03:08:25] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:08:25] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 403) on https://www.avito.ru/cheboksary?q=Iphone+13&s=104
+[2026-11-15 03:08:25] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:08:28] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Iphone+13&s=104
+[2026-11-15 03:11:16] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:11:17] [INFO] [avito_sdk:732] Following Avito client-side redirect to https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:11:17] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:11:17] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:11:20] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:13:03] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:13:04] [INFO] [avito_sdk:732] Following Avito client-side redirect to https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:13:04] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:13:04] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:13:07] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:13:07] [WARNING] [avito_sdk:327] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:13:07] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:13:07] [INFO] [avito_sdk:732] Following Avito client-side redirect to https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:13:08] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:13:08] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:13:10] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:13:10] [WARNING] [avito_sdk:327] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:14:35] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:14:36] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=iphone+13
+[2026-11-15 03:14:36] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:14:38] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=iphone+13
+[2026-11-15 03:14:38] [WARNING] [avito_sdk:327] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=iphone+13
+[2026-11-15 03:17:36] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:17:36] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:17:36] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:17:36] [INFO] [avito_sdk:113] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-15 03:17:36] [INFO] [avito_sdk:113] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-15 03:17:36] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:17:36] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:17:36] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:17:36] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:18:37] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:18:37] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:18:37] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:18:37] [INFO] [avito_sdk:113] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-15 03:18:37] [INFO] [avito_sdk:113] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-15 03:18:37] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:18:37] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:18:37] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:18:38] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:19:10] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:19:10] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Iphone+13&s=104
+[2026-11-15 03:19:10] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:19:13] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Iphone+13&s=104
+[2026-11-15 03:19:13] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:19:15] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Iphone+13&s=104
+[2026-11-15 03:19:15] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:19:20] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Iphone+13&s=104
+[2026-11-15 03:19:20] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:19:27] [INFO] [avito_sdk:732] Following Avito client-side redirect to https://www.avito.ru/cheboksary/telefony/mobilnye_telefony/apple/iphone_13-ASgBAgICA0SywA3svcgBtMANzqs5sMENiPw3?context=H4sIAAAAAAAA_0yQTXObMBiE_4uvPfQF46Ym00MtF40YQYocC8QNSTEfETgNXyad_veOnHjao2ZX7z67he_4v3vfAX-lzq-vT2qoz93qvvc9z_NXpBsUaYNGYzNJM9cPZq5Vy2eJgybnc02Duc6zyr5HkbEX6W4UaV4UGdABxJT0Gn8Huk8mjSmJ8Q-gTTJucQSCsjLGlKI9KzX6BPSOlQNagGasHPAOBE36Ae9B3LFaIw_osQR6SvoYfQaxT6arJyrnX0OocDXJ9lhGjz_RuGwUqS-KdLtepLGRKR918M4tWt7LtX7XW2aUazppcqO6-B93u5lU61QSOZXEfLF_bUeJzVisY-uRT851g4tO-ZvVH-xGXeDkWbjJEPmSofA_pvgj7zIJN4Ai3Y6HI1OkObtxQ5bocbe19zXm3o0TwusWX4FmyWS7C8qaG0fKocDb54-ctzwNFuFWJ9Xy5yILjVgzRTpHnw7k2-r-z98BAOubhEXdAQAA&localPriority=0&s=104
+[2026-11-15 03:19:28] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/telefony/mobilnye_telefony/apple/iphone_13-ASgBAgICA0SywA3svcgBtMANzqs5sMENiPw3?context=H4sIAAAAAAAA_0yQTXObMBiE_4uvPfQF46Ym00MtF40YQYocC8QNSTEfETgNXyad_veOnHjao2ZX7z67he_4v3vfAX-lzq-vT2qoz93qvvc9z_NXpBsUaYNGYzNJM9cPZq5Vy2eJgybnc02Duc6zyr5HkbEX6W4UaV4UGdABxJT0Gn8Huk8mjSmJ8Q-gTTJucQSCsjLGlKI9KzX6BPSOlQNagGasHPAOBE36Ae9B3LFaIw_osQR6SvoYfQaxT6arJyrnX0OocDXJ9lhGjz_RuGwUqS-KdLtepLGRKR918M4tWt7LtX7XW2aUazppcqO6-B93u5lU61QSOZXEfLF_bUeJzVisY-uRT851g4tO-ZvVH-xGXeDkWbjJEPmSofA_pvgj7zIJN4Ai3Y6HI1OkObtxQ5bocbe19zXm3o0TwusWX4FmyWS7C8qaG0fKocDb54-ctzwNFuFWJ9Xy5yILjVgzRTpHnw7k2-r-z98BAOubhEXdAQAA&localPriority=0&s=104
+[2026-11-15 03:19:28] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:19:32] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/telefony/mobilnye_telefony/apple/iphone_13-ASgBAgICA0SywA3svcgBtMANzqs5sMENiPw3?context=H4sIAAAAAAAA_0yQTXObMBiE_4uvPfQF46Ym00MtF40YQYocC8QNSTEfETgNXyad_veOnHjao2ZX7z67he_4v3vfAX-lzq-vT2qoz93qvvc9z_NXpBsUaYNGYzNJM9cPZq5Vy2eJgybnc02Duc6zyr5HkbEX6W4UaV4UGdABxJT0Gn8Huk8mjSmJ8Q-gTTJucQSCsjLGlKI9KzX6BPSOlQNagGasHPAOBE36Ae9B3LFaIw_osQR6SvoYfQaxT6arJyrnX0OocDXJ9lhGjz_RuGwUqS-KdLtepLGRKR918M4tWt7LtX7XW2aUazppcqO6-B93u5lU61QSOZXEfLF_bUeJzVisY-uRT851g4tO-ZvVH-xGXeDkWbjJEPmSofA_pvgj7zIJN4Ai3Y6HI1OkObtxQ5bocbe19zXm3o0TwusWX4FmyWS7C8qaG0fKocDb54-ctzwNFuFWJ9Xy5yILjVgzRTpHnw7k2-r-z98BAOubhEXdAQAA&localPriority=0&s=104
+[2026-11-15 03:19:32] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:19:50] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:19:53] [INFO] [avito_sdk:732] Following Avito client-side redirect to https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:19:54] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:19:54] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:19:58] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:19:58] [WARNING] [avito_sdk:327] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:19:58] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:19:59] [INFO] [avito_sdk:732] Following Avito client-side redirect to https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:19:59] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:19:59] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:20:01] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:20:01] [WARNING] [avito_sdk:327] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:24:45] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:24:49] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 03:24:49] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:24:52] [INFO] [avito_sdk:732] Following Avito client-side redirect to https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:24:52] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:24:52] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:24:55] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:24:55] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:25:02] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:25:02] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:25:15] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:25:15] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 03:25:15] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:25:18] [INFO] [avito_sdk:732] Following Avito client-side redirect to https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:25:18] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:25:18] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:28:16] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:28:16] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 429) on https://www.avito.ru/cheboksary?q=iphone+13
+[2026-11-15 03:28:16] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:28:19] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=iphone+13
+[2026-11-15 03:28:19] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:28:24] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=iphone+13
+[2026-11-15 03:28:24] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:28:32] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=iphone+13
+[2026-11-15 03:28:32] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:28:34] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=iphone+13
+[2026-11-15 03:28:34] [WARNING] [avito_sdk:327] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=iphone+13
+[2026-11-15 03:29:21] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:29:23] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=iphone+14
+[2026-11-15 03:29:23] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:29:26] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=iphone+14
+[2026-11-15 03:29:26] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:29:28] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=iphone+14
+[2026-11-15 03:29:28] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:29:35] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=iphone+14
+[2026-11-15 03:29:35] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:29:39] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=iphone+14
+[2026-11-15 03:29:39] [WARNING] [avito_sdk:327] Error fetching search page 1 attempt 1/1: Avito security challenge/block page on https://www.avito.ru/cheboksary?q=iphone+14
+[2026-11-15 03:32:10] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:32:11] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 03:32:11] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:32:13] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 403) on https://www.avito.ru/cheboksary?q=Playstation+5&s=104
+[2026-11-15 03:32:13] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:32:16] [INFO] [avito_sdk:732] Following Avito client-side redirect to https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:32:16] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Playstation+5&s=104
+[2026-11-15 03:32:16] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:32:20] [WARNING] [avito_sdk:118] [ProxyAudit] [WARN] Proxy connected without IP rotation (http://***:***@gw.proxmint.com:823)! Warning: Automatic IP change is required to prevent WAF rate-limiting.
+[2026-11-15 03:32:26] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary?q=Nintendo+Switch&s=104
+[2026-11-15 03:32:26] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:32:31] [INFO] [avito_sdk:732] Following Avito client-side redirect to https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:32:33] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:32:33] [INFO] [avito_sdk:317] Retrying Avito request with challenge cookies
+[2026-11-15 03:32:37] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:32:37] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:32:39] [WARNING] [avito_sdk:307] Avito security challenge/block detected (status 439) on https://www.avito.ru/cheboksary/igry_pristavki_i_programmy/igry_pristavki_i_programmy/igrovye_pristavki_i_aksessuary/igrovye_pristavki-ASgBAgICAkSSAsoJ9M0UmsqPAw?localPriority=0&q=Nintendo+Switch&s=104
+[2026-11-15 03:32:39] [INFO] [avito_sdk:323] Resetting session for a fresh-identity retry
+[2026-11-15 03:33:55] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:33:55] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:33:55] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:33:55] [INFO] [avito_sdk:113] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-15 03:33:55] [INFO] [avito_sdk:113] [ProxyAudit] [OK] Mobile proxy connected and active (http://***:***@127.0.0.1:8080, IP rotation configured).
+[2026-11-15 03:33:55] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:33:56] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:33:56] [WARNING] [avito_sdk:537] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+[2026-11-15 03:33:56] [WARNING] [avito_sdk:123] [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
